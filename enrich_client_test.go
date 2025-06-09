@@ -36,10 +36,10 @@ func (s *simpleTestClient) GetModel(ctx context.Context, deviceType string) (mod
 }
 
 func generateEvents(tb testing.TB) []*model.PlaybackEvent {
-	const generateEventsNum = 10
+	const generateEventsNum = 100
 	out := make([]*model.PlaybackEvent, generateEventsNum)
-	for i := range generateEventsNum {
 
+	for i := range generateEventsNum {
 		event := model.PlaybackEvent{
 			ID:          1,
 			UserID:      fmt.Sprintf("u_%d", i),
